@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-11-29T18:38:51.653657+00:00",
-  "finished_at": "2026-11-29T18:42:33.790539+00:00",
+  "started_at": "2026-11-30T23:17:36.635033+00:00",
+  "finished_at": "2026-11-30T23:23:19.851211+00:00",
   "trigger": "schedule",
   "mode": "full",
   "stores": {
@@ -59,13 +59,13 @@
     },
     "plesio": {
       "errors": [],
-      "discovered": 14,
-      "attempted": 14,
+      "discovered": 13,
+      "attempted": 13,
       "skipped": 0,
       "coverage": "bounded discovery; not all store inventory",
-      "requests": 16,
+      "requests": 15,
       "status": "success",
-      "products_found": 14,
+      "products_found": 13,
       "products_verified": 0
     },
     "buybest": {
@@ -79,8 +79,8 @@
       ]
     }
   },
-  "last_successful_scan": "2026-11-29T18:42:33.790539+00:00",
-  "new_price_reductions": 0,
+  "last_successful_scan": "2026-11-30T23:23:19.851211+00:00",
+  "new_price_reductions": 3,
   "scope": "Enabled adapters only; partial market coverage",
   "stores_checked": 7,
   "successful_stores": [
