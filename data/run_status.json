@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-02T07:50:07.909995+00:00",
-  "finished_at": "2026-12-02T07:53:03.329054+00:00",
+  "started_at": "2026-12-03T12:28:12.991684+00:00",
+  "finished_at": "2026-12-03T12:31:08.824332+00:00",
   "trigger": "schedule",
   "mode": "full",
   "stores": {
@@ -39,12 +39,12 @@
       "errors": [],
       "discovered": 31,
       "attempted": 16,
-      "skipped": 1,
+      "skipped": 0,
       "coverage": "bounded discovery; not all store inventory",
       "requests": 20,
       "status": "success",
-      "products_found": 15,
-      "products_verified": 15
+      "products_found": 16,
+      "products_verified": 16
     },
     "technomarket": {
       "errors": [],
@@ -78,7 +78,7 @@
       ]
     }
   },
-  "last_successful_scan": "2026-12-02T07:53:03.329054+00:00",
+  "last_successful_scan": "2026-12-03T12:31:08.824332+00:00",
   "new_price_reductions": 0,
   "scope": "Enabled adapters only; partial market coverage",
   "stores_checked": 7,
@@ -94,5 +94,5 @@
     "plesio",
     "buybest"
   ],
-  "products_verified": 24
+  "products_verified": 25
 }
