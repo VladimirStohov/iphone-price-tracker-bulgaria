@@ -1,19 +1,19 @@
 {
-  "started_at": "2026-12-03T12:28:12.991684+00:00",
-  "finished_at": "2026-12-03T12:31:08.824332+00:00",
+  "started_at": "2026-12-04T18:55:08.704884+00:00",
+  "finished_at": "2026-12-04T18:58:21.431900+00:00",
   "trigger": "schedule",
   "mode": "full",
   "stores": {
     "istyle": {
       "errors": [],
-      "discovered": 13,
-      "attempted": 13,
+      "discovered": 14,
+      "attempted": 14,
       "skipped": 4,
       "coverage": "bounded discovery; not all store inventory",
-      "requests": 19,
+      "requests": 20,
       "status": "success",
-      "products_found": 9,
-      "products_verified": 9
+      "products_found": 10,
+      "products_verified": 10
     },
     "ardes": {
       "status": "failed",
@@ -31,7 +31,7 @@
       "products_verified": 0,
       "errors": [
         {
-          "error": "ValueError: No valid product offers; adapter requires maintenance. [{'url': 'https://www.emag.bg/search/iphone%2015', 'error': 'HTTPError: HTTP Error 511: '}, {'url': 'https://www.emag.bg/search/iphone%2016', 'error': 'PermissionError: Disallowed by robots.txt: /search/iphone%2016'}]"
+          "error": "ValueError: No valid product offers; adapter requires maintenance. []"
         }
       ]
     },
@@ -78,7 +78,7 @@
       ]
     }
   },
-  "last_successful_scan": "2026-12-03T12:31:08.824332+00:00",
+  "last_successful_scan": "2026-12-04T18:58:21.431900+00:00",
   "new_price_reductions": 0,
   "scope": "Enabled adapters only; partial market coverage",
   "stores_checked": 7,
@@ -94,5 +94,5 @@
     "plesio",
     "buybest"
   ],
-  "products_verified": 25
+  "products_verified": 26
 }
