@@ -1,19 +1,19 @@
 {
-  "started_at": "2026-12-06T18:39:47.294104+00:00",
-  "finished_at": "2026-12-06T18:42:47.243791+00:00",
+  "started_at": "2026-12-07T23:44:33.508329+00:00",
+  "finished_at": "2026-12-07T23:47:29.124628+00:00",
   "trigger": "schedule",
   "mode": "full",
   "stores": {
     "istyle": {
       "errors": [],
-      "discovered": 14,
-      "attempted": 14,
+      "discovered": 13,
+      "attempted": 13,
       "skipped": 4,
       "coverage": "bounded discovery; not all store inventory",
-      "requests": 20,
+      "requests": 19,
       "status": "success",
-      "products_found": 10,
-      "products_verified": 10
+      "products_found": 9,
+      "products_verified": 9
     },
     "ardes": {
       "status": "failed",
@@ -78,7 +78,7 @@
       ]
     }
   },
-  "last_successful_scan": "2026-12-06T18:42:47.243791+00:00",
+  "last_successful_scan": "2026-12-07T23:47:29.124628+00:00",
   "new_price_reductions": 0,
   "scope": "Enabled adapters only; partial market coverage",
   "stores_checked": 7,
@@ -94,5 +94,5 @@
     "plesio",
     "buybest"
   ],
-  "products_verified": 26
+  "products_verified": 25
 }
