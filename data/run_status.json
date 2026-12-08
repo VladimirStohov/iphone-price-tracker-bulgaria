@@ -1,19 +1,19 @@
 {
-  "started_at": "2026-12-07T23:44:33.508329+00:00",
-  "finished_at": "2026-12-07T23:47:29.124628+00:00",
+  "started_at": "2026-12-08T21:52:41.126336+00:00",
+  "finished_at": "2026-12-08T21:54:33.207507+00:00",
   "trigger": "schedule",
   "mode": "full",
   "stores": {
     "istyle": {
       "errors": [],
-      "discovered": 13,
-      "attempted": 13,
+      "discovered": 12,
+      "attempted": 12,
       "skipped": 4,
       "coverage": "bounded discovery; not all store inventory",
-      "requests": 19,
+      "requests": 18,
       "status": "success",
-      "products_found": 9,
-      "products_verified": 9
+      "products_found": 8,
+      "products_verified": 8
     },
     "ardes": {
       "status": "failed",
@@ -36,15 +36,14 @@
       ]
     },
     "ozone": {
-      "errors": [],
-      "discovered": 31,
-      "attempted": 16,
-      "skipped": 0,
-      "coverage": "bounded discovery; not all store inventory",
-      "requests": 20,
-      "status": "success",
-      "products_found": 16,
-      "products_verified": 16
+      "status": "failed",
+      "products_found": 0,
+      "products_verified": 0,
+      "errors": [
+        {
+          "error": "ValueError: No valid product offers; adapter requires maintenance. [{'url': 'https://www.ozone.bg/group-telefoni-apple/', 'error': 'HTTPError: HTTP Error 403: Forbidden'}, {'url': 'https://www.ozone.bg/group-telefoni-apple/?p=2', 'error': 'PermissionError: Retailer stopped for this run after HTTP 403/429; no retries or bypass'}]"
+        }
+      ]
     },
     "technomarket": {
       "errors": [],
@@ -78,21 +77,21 @@
       ]
     }
   },
-  "last_successful_scan": "2026-12-07T23:47:29.124628+00:00",
+  "last_successful_scan": "2026-12-08T21:54:33.207507+00:00",
   "new_price_reductions": 0,
   "scope": "Enabled adapters only; partial market coverage",
   "stores_checked": 7,
   "successful_stores": [
     "istyle",
-    "ozone",
     "technomarket"
   ],
   "partial_stores": [],
   "failed_stores": [
     "ardes",
     "emag",
+    "ozone",
     "plesio",
     "buybest"
   ],
-  "products_verified": 25
+  "products_verified": 8
 }
