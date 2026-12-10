@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-08T21:52:41.126336+00:00",
-  "finished_at": "2026-12-08T21:54:33.207507+00:00",
+  "started_at": "2026-12-10T00:46:42.195687+00:00",
+  "finished_at": "2026-12-10T00:49:32.689387+00:00",
   "trigger": "schedule",
   "mode": "full",
   "stores": {
@@ -36,14 +36,15 @@
       ]
     },
     "ozone": {
-      "status": "failed",
-      "products_found": 0,
-      "products_verified": 0,
-      "errors": [
-        {
-          "error": "ValueError: No valid product offers; adapter requires maintenance. [{'url': 'https://www.ozone.bg/group-telefoni-apple/', 'error': 'HTTPError: HTTP Error 403: Forbidden'}, {'url': 'https://www.ozone.bg/group-telefoni-apple/?p=2', 'error': 'PermissionError: Retailer stopped for this run after HTTP 403/429; no retries or bypass'}]"
-        }
-      ]
+      "errors": [],
+      "discovered": 30,
+      "attempted": 16,
+      "skipped": 0,
+      "coverage": "bounded discovery; not all store inventory",
+      "requests": 20,
+      "status": "success",
+      "products_found": 16,
+      "products_verified": 16
     },
     "technomarket": {
       "errors": [],
@@ -77,21 +78,21 @@
       ]
     }
   },
-  "last_successful_scan": "2026-12-08T21:54:33.207507+00:00",
+  "last_successful_scan": "2026-12-10T00:49:32.689387+00:00",
   "new_price_reductions": 0,
   "scope": "Enabled adapters only; partial market coverage",
   "stores_checked": 7,
   "successful_stores": [
     "istyle",
+    "ozone",
     "technomarket"
   ],
   "partial_stores": [],
   "failed_stores": [
     "ardes",
     "emag",
-    "ozone",
     "plesio",
     "buybest"
   ],
-  "products_verified": 8
+  "products_verified": 24
 }
