@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-14T01:44:22.286841+00:00",
-  "finished_at": "2026-12-14T01:47:13.439103+00:00",
+  "started_at": "2026-12-15T07:31:35.776182+00:00",
+  "finished_at": "2026-12-15T07:34:35.473134+00:00",
   "trigger": "schedule",
   "mode": "full",
   "stores": {
@@ -10,7 +10,7 @@
       "products_verified": 0,
       "errors": [
         {
-          "error": "ValueError: No valid product offers; adapter requires maintenance. [{'url': 'https://istyle.bg/products/iphone-16-mye73zd-a', 'error': 'Missing actual seller'}, {'url': 'https://istyle.bg/products/iphone-16-mye73zd-a', 'error': 'Missing actual seller'}]"
+          "error": "ValueError: No valid product offers; adapter requires maintenance. [{'url': 'https://istyle.bg/products/iphone-15-mtp13rx-a', 'error': 'Missing actual seller'}, {'url': 'https://istyle.bg/products/iphone-15-mtp13rx-a', 'error': 'Missing actual seller'}]"
         }
       ]
     },
@@ -36,7 +36,7 @@
     },
     "ozone": {
       "errors": [],
-      "discovered": 30,
+      "discovered": 29,
       "attempted": 16,
       "skipped": 0,
       "coverage": "bounded discovery; not all store inventory",
@@ -77,7 +77,7 @@
       ]
     }
   },
-  "last_successful_scan": "2026-12-14T01:47:13.439103+00:00",
+  "last_successful_scan": "2026-12-15T07:34:35.473134+00:00",
   "new_price_reductions": 0,
   "scope": "Enabled adapters only; partial market coverage",
   "stores_checked": 7,
