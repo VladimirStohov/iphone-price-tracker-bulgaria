@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-18T16:09:38.984771+00:00",
-  "finished_at": "2026-12-18T16:12:26.121074+00:00",
+  "started_at": "2026-12-19T15:26:46.917286+00:00",
+  "finished_at": "2026-12-19T15:29:34.659621+00:00",
   "trigger": "schedule",
   "mode": "full",
   "stores": {
@@ -77,7 +77,7 @@
       ]
     }
   },
-  "last_successful_scan": "2026-12-18T16:12:26.121074+00:00",
+  "last_successful_scan": "2026-12-19T15:29:34.659621+00:00",
   "new_price_reductions": 0,
   "scope": "Enabled adapters only; partial market coverage",
   "stores_checked": 7,
